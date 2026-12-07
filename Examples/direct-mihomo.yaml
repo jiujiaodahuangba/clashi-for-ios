@@ -1,0 +1,9 @@
+mode: rule
+proxies: []
+proxy-groups: []
+rules:
+  - MATCH,DIRECT
+dns:
+  enable: true
+  nameserver:
+    - https://1.1.1.1/dns-query

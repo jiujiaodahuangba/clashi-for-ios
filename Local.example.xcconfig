@@ -1,0 +1,4 @@
+#include "Config/Defaults.xcconfig"
+// Copy to Local.xcconfig, then enter your own signing team and bundle identifier.
+// DEVELOPMENT_TEAM = ABCDE12345
+// CLASHI_BUNDLE_ID = com.example.clashi

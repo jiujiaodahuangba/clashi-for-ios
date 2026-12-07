@@ -1,0 +1,8 @@
+{
+  "dns": {
+    "servers": [{ "type": "https", "tag": "cloudflare", "server": "1.1.1.1" }],
+    "final": "cloudflare"
+  },
+  "outbounds": [{ "type": "direct", "tag": "direct" }],
+  "route": { "final": "direct" }
+}

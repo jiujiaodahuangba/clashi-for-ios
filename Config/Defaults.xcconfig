@@ -1,0 +1,2 @@
+CLASHI_BUNDLE_ID = com.clashi.ios.dev
+CLASHI_APP_GROUP = group.$(CLASHI_BUNDLE_ID)
