@@ -35,7 +35,7 @@ final class PacketTunnelProvider: NEPacketTunnelProvider {
                             callback(settingError)
                             return
                         }
-                        let problem = CoreStart(profile.core.rawValue, profile.configuration, directory.path) ?? "无法调用 VPN 内核。"
+                        let problem = CoreStart(profile.core.rawValue, profile.configuration, directory.path)
                         if problem.isEmpty {
                             self.running = true
                             callback(nil)

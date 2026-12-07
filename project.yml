@@ -47,6 +47,8 @@ targets:
     dependencies:
       - sdk: SystemConfiguration.framework
       - sdk: Security.framework
+      - sdk: UIKit.framework
+      - sdk: libresolv.tbd
       - framework: Frameworks/ClashiCore.xcframework
         embed: false
       - sdk: NetworkExtension.framework
