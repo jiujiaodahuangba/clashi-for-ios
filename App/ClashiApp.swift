@@ -49,11 +49,7 @@ private struct Dashboard: View {
                 }
             }
             .navigationTitle("Clashi")
-            .toolbar {
-                ToolbarItem(placement: .primaryAction) {
-                    Button("导入", systemImage: "plus") { showImport = true }
-                }
-            }
+            .toolbar { importToolbarItem }
             .sheet(isPresented: $showImport) { ImportView(onSave: model.save) }
             .task { await model.load() }
             .onReceive(NotificationCenter.default.publisher(for: .NEVPNStatusDidChange)) { _ in
@@ -71,6 +67,17 @@ private struct Dashboard: View {
                 Button("关闭") { model.error = nil }
             } message: {
                 Text(model.error ?? "")
+            }
+        }
+    }
+
+    @ToolbarContentBuilder
+    private var importToolbarItem: some ToolbarContent {
+        ToolbarItem(placement: .primaryAction) {
+            Button {
+                showImport = true
+            } label: {
+                Label("导入", systemImage: "plus")
             }
         }
     }
