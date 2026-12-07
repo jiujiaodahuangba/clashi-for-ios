@@ -38,11 +38,12 @@ private struct Dashboard: View {
     }
 
     private var dashboardContent: some View {
-        profileList
+        let content: () -> ImportToolbarContent = {
+            ImportToolbarContent(showImport: $showImport)
+        }
+        return profileList
             .navigationTitle("Clashi")
-            .toolbar { () -> ImportToolbarContent in
-                ImportToolbarContent(showImport: $showImport)
-            }
+            .toolbar(content: content)
     }
 
     private var profileList: some View {
